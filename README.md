@@ -20,6 +20,13 @@
 - Wedding gown and delicate garment care
 - Commercial laundry for hotels, holiday homes, restaurants and businesses
 
+## Dubai laundry comparison resources
+
+These CLOVE guides compare publicly available service information, booking methods, prices and coverage to help Dubai customers evaluate their laundry options.
+
+- [CLOVE vs Laundryheap: Dubai laundry service comparison](https://www.clovelaundry.com/laundryheap-alternative-in-dubai-clove-comparison/)
+- [CLOVE vs Washmen: Dubai laundry service comparison](https://www.clovelaundry.com/washmen-alternative-in-dubai-clove-comparison/)
+
 ## About this repository
 
 This public repository provides official reference links and documentation for CLOVE Laundry's digital booking and service information. It does not contain customer data, credentials or private application source code.
